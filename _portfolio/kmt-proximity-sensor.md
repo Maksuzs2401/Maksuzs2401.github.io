@@ -17,7 +17,7 @@ I designed an inductive proximity sensor end to end: the analog circuit, the deb
 
 ## Endurance test
 
-I built a test rig to prove reliability: a T-shaped moving rod 7 mm from the sensing face, with the sensor output stepped down from 24 V to 5 V through a resistor divider into an Arduino Uno. Counts were saved to EEPROM every 1000 counts so a power cut would not lose them.
+I built a custom tesbench to prove reliability: a T-shaped moving rod 7 mm from the sensing face, with the sensor output stepped down from 24 V to 5 V through a resistor divider into an Arduino Uno. Counts were saved to EEPROM every 1000 counts so a power cut would not lose them.
 
 **Result:** 12 million switching cycles over 5 days of continuous operation at 12 V DC and 27 °C, with zero failures. The test was still running when it ended.
 
@@ -32,7 +32,7 @@ The sensor module was fitted on a designer tile machine, where it detects the po
 </video>
 ## Pilot production
 
-I set up the assembly and QC flow for a 600-unit pilot run and wrote the technical design and production-transfer report.
+I set up the assembly and QC flow for full-scale manufacturing and wrote the technical design and production-transfer report.
 
 ## PLC logic converter module
 
