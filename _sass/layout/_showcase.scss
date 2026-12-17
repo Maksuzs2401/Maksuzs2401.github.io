@@ -322,15 +322,22 @@ html[data-theme="dark"] .showcase {
 .project-card__media {
   width: 100%;
   aspect-ratio: 16 / 9.5;
-  background: #1e293b;
+  background: #000;
   border-bottom: 1px solid var(--card-border);
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
   img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
+  }
+
+  img[src$=".svg"] {
+    object-fit: cover;
   }
 }
 

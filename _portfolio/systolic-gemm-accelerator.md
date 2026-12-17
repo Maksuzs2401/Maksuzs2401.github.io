@@ -5,13 +5,15 @@ collection: portfolio
 category: project
 order: 2
 header:
-  teaser: placeholders/systolic-gemm-placeholder.svg
+  teaser: systolic_array.png
 ---
 
 **Tech Stack:** SystemVerilog | Xilinx Vivado | DSP48E2 | AXI4-Stream | Floorplanning (Pblock)
 
-<!-- Replace the image src below with your Vivado Pblock floorplan / simulation screenshot in /images/ -->
-<img src="/images/placeholders/systolic-gemm-placeholder.svg" alt="Systolic-Array GEMM Accelerator" style="max-width:600px; width:100%; height:auto; display:block; margin:1.25em auto; border-radius:8px;">
+<figure style="margin:1.25em auto; text-align:center;">
+  <img src="/images/systolic_array.png" alt="Vivado Pblock Floorplan for 16x16 INT8 Systolic-Array GEMM Accelerator" style="max-height:520px; max-width:100%; width:auto; height:auto; display:block; margin:0 auto; border-radius:8px; background:#000;">
+  <figcaption style="margin-top:0.5em; font-size:0.85em; color:var(--global-text-color-light);">Vivado physical floorplan (<code>pblock_1</code>) used to close timing at 200 MHz with zero failing endpoints (WNS +1.19 ns).</figcaption>
+</figure>
 
 ## Overview
 

@@ -5,13 +5,15 @@ collection: portfolio
 category: project
 order: 1
 header:
-  teaser: placeholders/sram-mac-placeholder.svg
+  teaser: layout_sram.png
 ---
 
 **Tech Stack:** 18 nm TSMC | Cadence Virtuoso | Custom VLSI Layout | SNM & Logical-Effort Timing Closure
 
-<!-- Replace the image src below with your Cadence layout / schematic screenshot in /images/ -->
-<img src="/images/placeholders/sram-mac-placeholder.svg" alt="SRAM-Based 4-bit MAC Accelerator" style="max-width:600px; width:100%; height:auto; display:block; margin:1.25em auto; border-radius:8px;">
+<figure style="margin:1.25em auto; text-align:center;">
+  <img src="/images/layout_sram.png" alt="Custom 16x4 6T SRAM Macro Layout in 18 nm TSMC" style="width:100%; max-width:760px; height:auto; display:block; margin:0 auto; border-radius:8px; background:#000;">
+  <figcaption style="margin-top:0.5em; font-size:0.85em; color:var(--global-text-color-light);">Custom 6T SRAM macro layout in 18 nm TSMC technology (Cadence Virtuoso).</figcaption>
+</figure>
 
 ## Overview
 

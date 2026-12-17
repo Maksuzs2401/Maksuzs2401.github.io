@@ -133,8 +133,7 @@ redirect_from:
       <!-- Project 1: SRAM-Based 4-bit MAC -->
       <article class="project-card">
         <div class="project-card__media">
-          <!-- Replace src with your Cadence layout / schematic screenshot in /images/ -->
-          <img src="/images/placeholders/sram-mac-placeholder.svg" alt="SRAM-Based 4-bit MAC Accelerator">
+          <img src="/images/layout_sram.png" alt="Custom 18nm TSMC 6T SRAM Macro Layout in Cadence Virtuoso">
         </div>
         <div class="project-card__body">
           <div class="project-card__metrics">
@@ -156,8 +155,7 @@ redirect_from:
       <!-- Project 2: Systolic-Array GEMM -->
       <article class="project-card">
         <div class="project-card__media">
-          <!-- Replace src with your Vivado Pblock / simulation screenshot in /images/ -->
-          <img src="/images/placeholders/systolic-gemm-placeholder.svg" alt="Systolic-Array GEMM Accelerator">
+          <img src="/images/systolic_array.png" alt="Vivado Pblock Floorplan for 16x16 INT8 Systolic-Array GEMM Accelerator">
         </div>
         <div class="project-card__body">
           <div class="project-card__metrics">
