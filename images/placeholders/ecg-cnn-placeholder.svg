@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <rect width="640" height="380" rx="12" fill="#1e293b"/>
+  <rect x="20" y="20" width="600" height="340" rx="8" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="8 6"/>
+  <g fill="none" stroke="#38bdf8" stroke-width="2.5" opacity="0.85">
+    <polyline points="220,140 255,140 268,125 280,155 295,85 310,170 324,132 342,140 360,126 378,140 420,140"/>
+  </g>
+  <text x="320" y="222" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="600">FPGA 1D-CNN ECG Arrhythmia Accelerator</text>
+  <text x="320" y="254" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14">Image Placeholder — Replace with Artix-7 Pipeline / Results</text>
+</svg>

@@ -1,7 +1,11 @@
 ---
 title: "Inductive Proximity Sensor and Logic Converter"
-excerpt: "End-to-end design of an industrial inductive proximity sensor, and Prototype development of logic converter module at KMT.<br/>>"
+excerpt: "End-to-end design of an industrial inductive proximity sensor, and prototype development of a PLC logic converter module at KMT."
 collection: portfolio
+category: experience
+order: 1
+header:
+  teaser: sensormodule.jpeg
 ---
 **Role:** R&D Engineer, KMT (Krishna Machine Tools), Jul 2025 – Jul 2026
 

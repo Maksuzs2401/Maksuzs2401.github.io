@@ -26,11 +26,11 @@ author:
   avatar           : "profile-2.jpeg"
   name             : "Sujal Makwana"
   pronouns         : # example: "she/her"  
-  bio              : "Digital Hardware | FPGA | VLSI "
+  bio              : "MSE EE @ UPenn | Digital Hardware, FPGA & VLSI"
   location         : "Philadelphia, PA"
-  employer         : 
+  employer         : "University of Pennsylvania"
   uri              :
-  email            :  
+  email            : "sujalm@engineering.upenn.edu"
 
   # Academic websites
   academia         : # URL

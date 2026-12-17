@@ -1,14 +1,77 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Projects & Engineering Work"
 permalink: /portfolio/
 author_profile: true
 ---
 
 {% include base_path %}
 
+<div class="showcase">
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
+  <section class="showcase-section">
+    <div class="showcase-section__header">
+      <h2>Industry &amp; Research Experience</h2>
+      <span class="showcase-section__sub">Click any card for full technical breakdown</span>
+    </div>
 
+    <div class="work-list">
+      {% assign exp_items = site.portfolio | where: "category", "experience" | sort: "order" %}
+      {% for post in exp_items %}
+        <article class="work-card">
+          <div class="work-card__body">
+            <h3 class="work-card__title">
+              <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+            </h3>
+            {% if post.excerpt %}
+              <p class="work-card__summary">{{ post.excerpt | strip_html }}</p>
+            {% endif %}
+            <div class="work-card__footer">
+              <span class="work-card__cta">Read Full Writeup &rarr;</span>
+            </div>
+          </div>
+          <div class="work-card__media">
+            {% if post.url contains "kmt-proximity-sensor" %}
+              <video autoplay loop muted playsinline preload="metadata" poster="{{ base_path }}/images/sensormodule.jpeg">
+                <source src="{{ base_path }}/files/sensor_field_testing.mp4" type="video/mp4">
+                <img src="{{ base_path }}/images/sensormodule.jpeg" alt="{{ post.title }}">
+              </video>
+            {% elsif post.header.teaser %}
+              <img src="{{ base_path }}/images/{{ post.header.teaser }}" alt="{{ post.title }}">
+            {% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="showcase-section">
+    <div class="showcase-section__header">
+      <h2>Hardware Architecture, VLSI &amp; FPGA Projects</h2>
+      <span class="showcase-section__sub">Click any card for full project details</span>
+    </div>
+
+    <div class="projects-grid">
+      {% assign proj_items = site.portfolio | where: "category", "project" | sort: "order" %}
+      {% for post in proj_items %}
+        <article class="project-card">
+          {% if post.header.teaser %}
+            <div class="project-card__media">
+              <img src="{{ base_path }}/images/{{ post.header.teaser }}" alt="{{ post.title }}">
+            </div>
+          {% endif %}
+          <div class="project-card__body">
+            <h3 class="project-card__title">
+              <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+            </h3>
+            {% if post.excerpt %}
+              <p class="work-card__summary">{{ post.excerpt | strip_html }}</p>
+            {% endif %}
+            <span class="project-card__cta">Project Details &rarr;</span>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+</div>

@@ -1,7 +1,11 @@
 ---
-title: "UAV-Mountable DFB laser based water vapor measurement system"
-excerpt: "Integration of a UAV-mounted water-vapor sensing payload and design of a laser-driver protection circuit at the Photonic Sensors Lab, IIT Gandhinagar.<br/>>"
+title: "UAV-Mountable DFB Laser Based Water Vapor Measurement System"
+excerpt: "Integration of a UAV-mounted water-vapor sensing payload and design of a laser-driver protection circuit at the Photonic Sensors Lab, IIT Gandhinagar."
 collection: portfolio
+category: experience
+order: 2
+header:
+  teaser: uav-day.jpeg
 ---
 
 ## The system
@@ -18,6 +22,11 @@ I was the part of the [Photonic Sensors Lab](https://www.photonicsensorslab.com/
 ## Payload integration
 
 The payload had to fit under the hexacopter and run on batteries. A Raspberry Pi runs the measurement algorithm, a PicoScope digitizes the photodetector signal, a 4G (GSM) module provides remote access, and buck converters supply the voltage levels each component needs. 
+
+<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:1rem; margin:1.25em 0;">
+  <img src="/images/uav-day.jpeg" alt="UAV-mounted optical sensing payload closeup" style="width:100%; height:240px; object-fit:cover; border-radius:8px;">
+  <img src="/images/UAV-night.jpeg" alt="Hexacopter field trial at IIT Gandhinagar" style="width:100%; height:240px; object-fit:cover; border-radius:8px;">
+</div>
 
 ## Field trials
 
