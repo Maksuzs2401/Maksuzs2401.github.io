@@ -30,7 +30,7 @@ redirect_from:
         <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
       </a>
       <a href="mailto:sujalm@engineering.upenn.edu" class="btn btn--inverse">
-        <i class="fas fa-envelope" aria-hidden="true"></i> Email
+        <i class="fas fa-envelope" aria-hidden="true"></i> sujalm@engineering.upenn.edu
       </a>
     </div>
 
@@ -119,6 +119,30 @@ redirect_from:
           <span class="work-card__media-badge"><i class="fas fa-camera" aria-hidden="true"></i> UAV Payload • Click to Open</span>
         </div>
       </article>
+    </div>
+  </section>
+
+  <!-- Publications Summary -->
+  <section class="showcase-section">
+    <div class="showcase-section__header">
+      <h2>Publications</h2>
+      <a href="/publications/" class="showcase-section__sub">View Publications Page &rarr;</a>
+    </div>
+
+    <div class="pub-compact-list">
+      <div class="pub-compact-item">
+        <p>
+          S. De, <strong>S. Makwana</strong>, H. Meisheri, and A. L. Chakraborty, &ldquo;A hexacopter-mounted automated 1f WMS system for vertically-resolved measurement of ambient water vapour,&rdquo;
+        </p>
+        <span class="pub-compact-venue">16th International Conference on Photonics 2024, IIT Kharagpur (Invited)</span>
+      </div>
+
+      <div class="pub-compact-item">
+        <p>
+          S. De, D. Paul, <strong>S. Makwana</strong>, H. Meisheri, K. T. V. Grattan, and A. L. Chakraborty, &ldquo;Vehicle-mounted and hexacopter-mounted ambient water vapour measurement using the R1f/&Delta;I1 WMS technique applied to a 1392 nm DFB laser,&rdquo;
+        </p>
+        <span class="pub-compact-venue">IEEE Sensors Journal (Under Review)</span>
+      </div>
     </div>
   </section>
 
@@ -219,30 +243,6 @@ redirect_from:
           <span class="project-card__cta">Project Details &rarr;</span>
         </div>
       </article>
-    </div>
-  </section>
-
-  <!-- Publications Summary -->
-  <section class="showcase-section">
-    <div class="showcase-section__header">
-      <h2>Publications</h2>
-      <a href="/publications/" class="showcase-section__sub">View Publications Page &rarr;</a>
-    </div>
-
-    <div class="pub-compact-list">
-      <div class="pub-compact-item">
-        <p>
-          S. De, <strong>S. Makwana</strong>, H. Meisheri, and A. L. Chakraborty, &ldquo;A hexacopter-mounted automated 1f WMS system for vertically-resolved measurement of ambient water vapour,&rdquo;
-        </p>
-        <span class="pub-compact-venue">16th International Conference on Photonics 2024, IIT Kharagpur (Invited)</span>
-      </div>
-
-      <div class="pub-compact-item">
-        <p>
-          S. De, D. Paul, <strong>S. Makwana</strong>, H. Meisheri, K. T. V. Grattan, and A. L. Chakraborty, &ldquo;Vehicle-mounted and hexacopter-mounted ambient water vapour measurement using the R1f/&Delta;I1 WMS technique applied to a 1392 nm DFB laser,&rdquo;
-        </p>
-        <span class="pub-compact-venue">IEEE Sensors Journal (Under Review)</span>
-      </div>
     </div>
   </section>
 

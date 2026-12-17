@@ -419,3 +419,10 @@ html[data-theme="dark"] .showcase {
   font-weight: 700;
   color: var(--pill-text);
 }
+
+/* Keep full email readable in the left sidebar without overflowing */
+.author__urls li a[href^="mailto:"] {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: 0.88em;
+}
