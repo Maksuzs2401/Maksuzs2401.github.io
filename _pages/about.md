@@ -35,13 +35,13 @@ redirect_from:
     </div>
 
     <div class="showcase-skills">
+      <span class="showcase-skill-tag">RTL-to-GDSII ASIC (Genus, Innovus, Tempus, Pegasus)</span>
       <span class="showcase-skill-tag">SystemVerilog / Verilog</span>
       <span class="showcase-skill-tag">FPGA (Artix-7, UltraScale+)</span>
+      <span class="showcase-skill-tag">18nm &amp; 45nm CMOS VLSI</span>
       <span class="showcase-skill-tag">AXI4-Stream &amp; Systolic Arrays</span>
-      <span class="showcase-skill-tag">18nm TSMC VLSI (Cadence)</span>
       <span class="showcase-skill-tag">Analog &amp; EMI Shielding</span>
-      <span class="showcase-skill-tag">PCB Design (KiCad, LTspice)</span>
-      <span class="showcase-skill-tag">Embedded C &amp; Python</span>
+      <span class="showcase-skill-tag">PCB Design &amp; Embedded C</span>
     </div>
   </section>
 
@@ -154,6 +154,32 @@ redirect_from:
     </div>
 
     <div class="projects-grid">
+      <!-- Featured Project 0: NVDLA CMAC RTL-to-GDSII ASIC -->
+      <article class="project-card project-card--featured">
+        <div class="project-card__body">
+          <div class="project-card__metrics">
+            <span class="metric-chip">45 nm CMOS (GPDK045)</span>
+            <span class="metric-chip">504 MHz (1.985 ns)</span>
+            <span class="metric-chip">14.2× Better FOM</span>
+            <span class="metric-chip">0 DRC • LVS MATCH</span>
+          </div>
+          <h3 class="project-card__title">
+            <a href="/portfolio/nvdla-cmac-asic/">NVDLA Convolution MAC (cmac_top) — RTL-to-GDSII ASIC Implementation &amp; Sign-Off</a>
+          </h3>
+          <ul class="project-card__bullets">
+            <li><strong>RTL &amp; Synthesis (Genus / LEC):</strong> Fused 64-row carry-save dot-product tree with dual-operand isolation (−90% logic power), 97% ICG clock gating, wrapper trimming (9 &rarr; 5 cycles), and 4-stage MAC retiming across 32 INT8 multipliers.</li>
+            <li><strong>Physical Design &amp; Tapeout Sign-Off (Innovus / Quantus / Tempus / Pegasus / Xcelium):</strong> Compacted floorplan to 89% utilization (28,355 &mu;m&sup2;, 0.75 mV IR drop, inverter-only CTS), cutting clock period 2.47× (4.90 &rarr; 1.985 ns, 0.282 pJ/MAC) with 0 STA/DRV/DRC violations, clean LVS MATCH, and 100%-annotated SDF gate-level power sign-off.</li>
+          </ul>
+          <span class="project-card__cta">Full RTL-to-GDSII Sign-Off Breakdown &rarr;</span>
+        </div>
+        <div class="project-card__media">
+          <div class="project-card__dual-dies">
+            <img src="/images/nvdla_cmac_placed.png" alt="NVDLA CMAC Placed Submodule Floorplan">
+            <img src="/images/nvdla_cmac_routed.png" alt="NVDLA CMAC Routed 45nm GDSII Layout">
+          </div>
+        </div>
+      </article>
+
       <!-- Project 1: SRAM-Based 4-bit MAC -->
       <article class="project-card">
         <div class="project-card__media">
