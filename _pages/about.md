@@ -154,8 +154,14 @@ redirect_from:
     </div>
 
     <div class="projects-grid">
-      <!-- Featured Project 0: NVDLA CMAC RTL-to-GDSII ASIC -->
-      <article class="project-card project-card--featured">
+      <!-- Project 1: NVDLA CMAC RTL-to-GDSII ASIC -->
+      <article class="project-card">
+        <div class="project-card__media">
+          <div class="project-card__dual-dies">
+            <img src="/images/nvdla_cmac_placed.png" alt="NVDLA CMAC Placed Submodule Floorplan">
+            <img src="/images/nvdla_cmac_routed.png" alt="NVDLA CMAC Routed 45nm GDSII Layout">
+          </div>
+        </div>
         <div class="project-card__body">
           <div class="project-card__metrics">
             <span class="metric-chip">45 nm CMOS (GPDK045)</span>
@@ -164,23 +170,17 @@ redirect_from:
             <span class="metric-chip">0 DRC • LVS MATCH</span>
           </div>
           <h3 class="project-card__title">
-            <a href="/portfolio/nvdla-cmac-asic/">NVDLA Convolution MAC (cmac_top) — RTL-to-GDSII ASIC Implementation &amp; Sign-Off</a>
+            <a href="/portfolio/nvdla-cmac-asic/">NVDLA Convolution MAC (cmac_top) — RTL-to-GDSII ASIC &amp; Sign-Off</a>
           </h3>
           <ul class="project-card__bullets">
-            <li><strong>RTL &amp; Synthesis (Genus / LEC):</strong> Fused 64-row carry-save dot-product tree with dual-operand isolation (−90% logic power), 97% ICG clock gating, wrapper trimming (9 &rarr; 5 cycles), and 4-stage MAC retiming across 32 INT8 multipliers.</li>
-            <li><strong>Physical Design &amp; Tapeout Sign-Off (Innovus / Quantus / Tempus / Pegasus / Xcelium):</strong> Compacted floorplan to 89% utilization (28,355 &mu;m&sup2;, 0.75 mV IR drop, inverter-only CTS), cutting clock period 2.47× (4.90 &rarr; 1.985 ns, 0.282 pJ/MAC) with 0 STA/DRV/DRC violations, clean LVS MATCH, and 100%-annotated SDF gate-level power sign-off.</li>
+            <li>Fused 64-row carry-save tree + dual-operand isolation (−90% logic power), 97% ICG clock gating, wrapper trimming (9 &rarr; 5 cycles), and 4-stage MAC retiming in Genus/LEC.</li>
+            <li>Compacted to 89% utilization (28,355 &mu;m&sup2;, 0.75 mV IR drop, inverter-only CTS), closing at 1.985 ns (0.282 pJ/MAC) across Innovus, Quantus, Tempus, Pegasus &amp; Xcelium SDF-GLS.</li>
           </ul>
           <span class="project-card__cta">Full RTL-to-GDSII Sign-Off Breakdown &rarr;</span>
         </div>
-        <div class="project-card__media">
-          <div class="project-card__dual-dies">
-            <img src="/images/nvdla_cmac_placed.png" alt="NVDLA CMAC Placed Submodule Floorplan">
-            <img src="/images/nvdla_cmac_routed.png" alt="NVDLA CMAC Routed 45nm GDSII Layout">
-          </div>
-        </div>
       </article>
 
-      <!-- Project 1: SRAM-Based 4-bit MAC -->
+      <!-- Project 2: SRAM-Based 4-bit MAC -->
       <article class="project-card">
         <div class="project-card__media">
           <img src="/images/layout_sram.png" alt="Custom 18nm TSMC 6T SRAM Macro Layout in Cadence Virtuoso">
@@ -199,6 +199,32 @@ redirect_from:
             <li>Designed a transistor-level 4-bit MAC (4×4 unsigned multiplier, 12-bit accumulator, FSM sequencer) for 16-element dot products.</li>
           </ul>
           <span class="project-card__cta">Project Details &rarr;</span>
+        </div>
+      </article>
+
+      <!-- Project 3: FPGA NASDAQ ITCH 5.0 Feed Handler & Level-1 Order Book -->
+      <article class="project-card">
+        <div class="project-card__media">
+          <video autoplay loop muted playsinline preload="metadata" poster="/images/itch_setup.jpeg">
+            <source src="/files/itch_bbosetup.mp4" type="video/mp4">
+            <img src="/images/itch_setup.jpeg" alt="DE10-Nano Cyclone V and Raspberry Pi 4B ITCH 5.0 Setup">
+          </video>
+          <span class="work-card__media-badge"><i class="fas fa-play" aria-hidden="true"></i> Live DE10-Nano Silicon</span>
+        </div>
+        <div class="project-card__body">
+          <div class="project-card__metrics">
+            <span class="metric-chip">Cyclone V @ 133.3 MHz</span>
+            <span class="metric-chip">133 ns Min • 207 ns p50</span>
+            <span class="metric-chip">200k AAPL • 0 Mismatches</span>
+          </div>
+          <h3 class="project-card__title">
+            <a href="/portfolio/fpga-itch-orderbook/">FPGA NASDAQ ITCH 5.0 Feed Handler &amp; Level-1 Order Book</a>
+          </h3>
+          <ul class="project-card__bullets">
+            <li>Gray-coded FWFT CDC FIFO + 1-byte/clk ITCH 5.0 parser feeding M10K XOR-shift order/price hash tables (Knuth Algorithm R delete) and Top-16 sorted register BBO ladders.</li>
+            <li>Verified live across 200,000 real <code>AAPL</code> orders streamed from Raspberry Pi 4B (<code>/dev/gpiomem</code>) to DE10-Nano silicon (+0.309 ns 4-corner slack, MTBF &gt; 1B yrs).</li>
+          </ul>
+          <span class="project-card__cta">Live Silicon Video &amp; Architecture &rarr;</span>
         </div>
       </article>
 

@@ -3,7 +3,7 @@ title: "FPGA-Based CNN Accelerator for ECG Arrhythmia Classification"
 excerpt: "Streaming INT8 1D-CNN hardware accelerator on Artix-7 FPGA closing timing at 100 MHz across 229 DSPs."
 collection: portfolio
 category: project
-order: 4
+order: 6
 header:
   teaser: placeholders/ecg-cnn-placeholder.svg
 ---

@@ -3,7 +3,7 @@ title: "Systolic-Array GEMM Accelerator"
 excerpt: "16x16 INT8 systolic array (256 PEs on DSP48E2) with AXI4-Stream wrapper closing timing at 200 MHz."
 collection: portfolio
 category: project
-order: 2
+order: 4
 header:
   teaser: systolic_array.png
 ---

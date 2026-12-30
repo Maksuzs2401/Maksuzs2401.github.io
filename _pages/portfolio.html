@@ -54,39 +54,32 @@ author_profile: true
     <div class="projects-grid">
       {% assign proj_items = site.portfolio | where: "category", "project" | sort: "order" %}
       {% for post in proj_items %}
-        <article class="project-card{% if post.order == 0 %} project-card--featured{% endif %}">
-          {% if post.order == 0 %}
-            <div class="project-card__body">
-              <h3 class="project-card__title">
-                <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
-              </h3>
-              {% if post.excerpt %}
-                <p class="work-card__summary">{{ post.excerpt | strip_html }}</p>
-              {% endif %}
-              <span class="project-card__cta">Project Details &rarr;</span>
-            </div>
-            <div class="project-card__media">
+        <article class="project-card">
+          <div class="project-card__media">
+            {% if post.url contains "nvdla-cmac-asic" %}
               <div class="project-card__dual-dies">
                 <img src="{{ base_path }}/images/nvdla_cmac_placed.png" alt="Placed NVDLA CMAC die">
                 <img src="{{ base_path }}/images/nvdla_cmac_routed.png" alt="Routed NVDLA CMAC GDSII die">
               </div>
-            </div>
-          {% else %}
-            {% if post.header.teaser %}
-              <div class="project-card__media">
-                <img src="{{ base_path }}/images/{{ post.header.teaser }}" alt="{{ post.title }}">
-              </div>
+            {% elsif post.url contains "fpga-itch-orderbook" %}
+              <video autoplay loop muted playsinline preload="metadata" poster="{{ base_path }}/images/itch_setup.jpeg">
+                <source src="{{ base_path }}/files/itch_bbosetup.mp4" type="video/mp4">
+                <img src="{{ base_path }}/images/itch_setup.jpeg" alt="{{ post.title }}">
+              </video>
+              <span class="work-card__media-badge"><i class="fas fa-play" aria-hidden="true"></i> Live DE10-Nano Silicon</span>
+            {% elsif post.header.teaser %}
+              <img src="{{ base_path }}/images/{{ post.header.teaser }}" alt="{{ post.title }}">
             {% endif %}
-            <div class="project-card__body">
-              <h3 class="project-card__title">
-                <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
-              </h3>
-              {% if post.excerpt %}
-                <p class="work-card__summary">{{ post.excerpt | strip_html }}</p>
-              {% endif %}
-              <span class="project-card__cta">Project Details &rarr;</span>
-            </div>
-          {% endif %}
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">
+              <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+            </h3>
+            {% if post.excerpt %}
+              <p class="work-card__summary">{{ post.excerpt | strip_html }}</p>
+            {% endif %}
+            <span class="project-card__cta">Project Details &rarr;</span>
+          </div>
         </article>
       {% endfor %}
     </div>

@@ -3,7 +3,7 @@ title: "SRAM-Based 4-bit MAC Accelerator"
 excerpt: "Custom 16x4 6T SRAM macro and transistor-level 4-bit Multiply-Accumulate (MAC) accelerator in 18 nm TSMC technology."
 collection: portfolio
 category: project
-order: 1
+order: 2
 header:
   teaser: layout_sram.png
 ---

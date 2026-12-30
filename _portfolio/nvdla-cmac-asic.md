@@ -3,7 +3,7 @@ title: "NVDLA Convolution MAC (cmac_top) — RTL-to-GDSII ASIC Implementation & 
 excerpt: "Full RTL-to-GDSII physical implementation and tapeout sign-off of NVIDIA Deep Learning Accelerator's 32-MAC convolution engine in 45 nm CMOS (504 MHz, 89% utilization, 14.2x FOM improvement, 0 DRC, LVS MATCH)."
 collection: portfolio
 category: project
-order: 0
+order: 1
 header:
   teaser: nvdla_cmac_routed.png
 ---

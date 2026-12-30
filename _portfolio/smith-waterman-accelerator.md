@@ -3,7 +3,7 @@ title: "Smith-Waterman AXI-Stream Accelerator"
 excerpt: "Low-latency systolic DNA sequence aligner achieving 86-cycle latency per 16-base alignment (1.6 GCUPS peak) at 100 MHz."
 collection: portfolio
 category: project
-order: 3
+order: 5
 header:
   teaser: placeholders/smith-waterman-placeholder.svg
 ---
